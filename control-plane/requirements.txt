@@ -4,4 +4,4 @@ psycopg[binary]==3.3.*
 pydantic==2.*
 PyJWT==2.*
 cryptography==50.*
-httpx==0.28.*
+httpx==0.29.*
